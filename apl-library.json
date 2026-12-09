@@ -1,20 +1,20 @@
 {
-  "name": "nanoarrow",
-  "package": "nanoarrow",
-  "version": "1.0.0",
-  "title": "مكتبة nanoarrow — مكتبة nanoarrow للغة APL للغة APL",
-  "description": "مكتبة nanoarrow للغة APL. كلمات عربية للغة APL تلف حزمة nanoarrow.",
-  "entry": "nanoarrow_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nanoarrow"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nanoarrow"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nanoarrow"
+ "name": "nanoarrow",
+ "package": "nanoarrow",
+ "version": "1.0.0",
+ "title": "مكتبة nanoarrow للغة APL",
+ "description": "مكتبة nanoarrow للغة APL. كلمات عربية للغة APL تلف حزمة nanoarrow.",
+ "entry": "nanoarrow_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nanoarrow"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nanoarrow"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nanoarrow"
 }
